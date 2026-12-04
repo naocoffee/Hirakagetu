@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>平花月 あそびながら覚える</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>平花月 あそびながら覚える</h1>
+    <nav>
+      <button class="tab active" data-tab="play">あそぶ</button>
+      <button class="tab" data-tab="flow">ながれ</button>
+      <button class="tab" data-tab="words">ことば</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- あそぶ -->
+    <section id="play" class="panel">
+      <div class="bar">
+        <span id="phase-title"></span>
+        <span id="score"></span>
+      </div>
+      <table class="seats"><tbody id="seats"></tbody></table>
+      <div id="mycard" class="mycard"></div>
+      <div id="stage" class="stage"></div>
+    </section>
+
+    <!-- ながれ -->
+    <section id="flow" class="panel" hidden>
+      <p class="lead">平花月の流れを、正しい順にタップしてください。</p>
+      <ol id="flow-done" class="flow-done"></ol>
+      <div id="flow-pool" class="flow-pool"></div>
+      <p id="flow-msg" class="msg"></p>
+      <button id="flow-reset">やりなおす</button>
+    </section>
+
+    <!-- ことば -->
+    <section id="words" class="panel" hidden>
+      <dl class="words">
+        <dt>折据（おりすえ）</dt><dd>札を入れる紙の箱。</dd>
+        <dt>札</dt><dd>表は松の絵。裏に「花・月・一・二・三」。</dd>
+        <dt>花</dt><dd>お茶を点てる人（点前をする）。</dd>
+        <dt>月</dt><dd>点てたお茶をいただく人。</dd>
+        <dt>一・二・三</dt><dd>役なし。最初の座決めでは、次客・三客・四客になる。</dd>
+        <dt>初花（しょばな）</dt><dd>最初の一服を点てる人。</dd>
+        <dt>二の花・三の花</dt><dd>二服目・三服目を点てる人。</dd>
+        <dt>仕舞花（しまいばな）</dt><dd>四服目を点て、道具を仕舞う人。</dd>
+        <dt>仮座（かりざ）</dt><dd>亭主が点前座に入る前に控える座。</dd>
+        <dt>すみかけ</dt><dd>折据を斜めにして送ること。「これで最後」の合図。</dd>
+        <dt>総礼</dt><dd>全員そろってするおじぎ。</dd>
+        <dt>七事式</dt><dd>花月を含む七つの稽古法。</dd>
+      </dl>
+    </section>
+  </main>
+
+  <footer>
+    <p>※札の受け渡し（替札など）や細かな所作は簡略化しています。稽古では先生・教本の指示に従ってください。</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
